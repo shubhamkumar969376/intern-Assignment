@@ -1,0 +1,76 @@
+.assignee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.assignee-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.assignee-header .title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.donut {
+  margin: 20px 0;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #ff8a3d 0 34%,
+    #ff5c5c 34% 56%,
+    #1a1678 56% 78%,
+    #eee 78% 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center {
+  width: 120px;
+  height: 120px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.center strong {
+  font-size: 20px;
+}
+
+.center span {
+  font-size: 12px;
+  color: #666;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.legend-item span {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}

@@ -1,0 +1,88 @@
+.tasks-top {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+/* HEADER */
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tasks-header h2 {
+  margin: 0;
+}
+
+.tasks-header p {
+  margin: 6px 0 0;
+  color: #777;
+}
+
+/* ACTIONS */
+.tasks-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-outline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  color: #fff;
+  background: linear-gradient(135deg, #ff5a5f, #ff8c42);
+}
+
+/* TABS */
+.tasks-tabs {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 12px;
+  color: #666;
+  cursor: pointer;
+}
+
+.tab.active {
+  color: #000;
+  border-bottom: 3px solid #ff8c42;
+}
+
+/* PROFILE */
+.tasks-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 12px;
+  color: #666;
+  cursor: pointer;
+}
+
+.tasks-profile img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
